@@ -78,7 +78,7 @@ let cardInteraction=null;
 let memoryMap=null;
 let marsTransitionRun=0;
 
-const BACKGROUND_MUSIC = { src: "audio/birthday-song.mp3", title: "送给朋友的生日歌" };
+const BACKGROUND_MUSIC = { src: "audio/birthday-song.mp3?v=2", title: "向阳而生" };
 let backgroundAudio = null;
 let musicEnabled = false;
 let musicWanted = false;
