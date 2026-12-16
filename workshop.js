@@ -6,7 +6,7 @@ import { createGalaxyEffects, galaxyTexture } from "./galaxy-effects.js?v=7";
 import { createGalaxyBackdrop } from './galaxy-backdrop.js?v=2';
 import { animateGalaxySurface } from './animated-surface.js?v=1';
 import { RemixTimeline } from "./remix-timeline.js?v=5";
-import { getRecipient, birthdayBlessing } from './birthday-profile.js?v=2';
+import { getRecipient, birthdayBlessing } from './birthday-profile.js?v=3';
 
 const STORAGE_KEY = "birthday-galaxy-cake-v4";
 const RECIPIENT_KEY='birthday-cake-recipient-v3';

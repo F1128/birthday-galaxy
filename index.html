@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="style.css?v=11">
   <link rel="stylesheet" href="galaxy.css?v=5">
   <link rel="stylesheet" href="birthday-gift.css?v=12">
-  <script src="app.js?v=30" defer></script>
+  <script src="app.js?v=31" defer></script>
 </head>
 <body class="awaiting-start awaiting-identity">
   <div class="ambient" aria-hidden="true"></div>
@@ -171,7 +171,7 @@
   </section>
 
   <section id="identity-screen" class="identity-screen" role="dialog" aria-modal="true" aria-labelledby="identity-title">
-    <form id="identity-form" class="identity-invitation" novalidate autocomplete="off"><span class="identity-seal" aria-hidden="true">♡</span><span class="identity-kicker">SOMEONE HAS A LITTLE SURPRISE FOR YOU</span><h1 id="identity-title">这份惊喜，<br>等你亲手打开。</h1><p class="identity-copy">用你的名字和生日，领取属于你的生日祝福。</p><label for="birthday-name">账号<span>你的名字</span></label><input id="birthday-name" name="birthday-name" type="text" maxlength="20" placeholder="今天，想被怎么称呼？" autocomplete="off" aria-describedby="identity-error" required><label for="birthday-password">密码<span>你的生日</span></label><div class="birthday-password-field"><input id="birthday-password" name="birthday-date" type="password" placeholder="例如 2000.02.01" autocomplete="off" inputmode="decimal" maxlength="10" aria-describedby="identity-birthday-hint identity-error" required><button id="birthday-password-toggle" type="button" aria-pressed="false" aria-label="显示生日">显示</button></div><p id="identity-birthday-hint" class="identity-hint">出生年份.月份.日期 · 用来准备你下一次生日的岁数</p><p id="identity-error" class="identity-error" role="alert"></p><button id="identity-submit" class="identity-submit" type="submit">打开只属于我的惊喜 <span aria-hidden="true">→</span></button><p class="identity-private">只在这台设备生成祝福，出生日期不会保存或上传。</p></form>
+    <form id="identity-form" class="identity-invitation" novalidate autocomplete="off"><span class="identity-seal" aria-hidden="true">♡</span><span class="identity-kicker">SOMEONE HAS A LITTLE SURPRISE FOR YOU</span><h1 id="identity-title">这份惊喜，<br>等你亲手打开。</h1><p class="identity-copy">用你的名字和生日，领取属于你的生日祝福。</p><label for="birthday-name">账号<span>你的名字</span></label><input id="birthday-name" name="birthday-name" type="text" maxlength="20" placeholder="今天，想被怎么称呼？" autocomplete="off" aria-describedby="identity-error" required><label for="birthday-password">密码<span>你的生日</span></label><div class="birthday-password-field"><input id="birthday-password" name="birthday-date" type="password" placeholder="例如 2000.02.01" autocomplete="off" inputmode="decimal" maxlength="10" aria-describedby="identity-birthday-hint identity-error" required><button id="birthday-password-toggle" type="button" aria-pressed="false" aria-label="显示生日">显示</button></div><p id="identity-birthday-hint" class="identity-hint">出生年份.月份.日期 · 用来计算你的生日岁数</p><p id="identity-error" class="identity-error" role="alert"></p><button id="identity-submit" class="identity-submit" type="submit">打开只属于我的惊喜 <span aria-hidden="true">→</span></button><p class="identity-private">只在这台设备生成祝福，出生日期不会保存或上传。</p></form>
   </section>
 
   <section id="end-screen" class="end-screen" hidden aria-labelledby="end-title">

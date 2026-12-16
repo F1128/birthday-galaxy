@@ -339,7 +339,7 @@ async function enterCake() {
   const transition=playMarsTransition();
   const navigation = ++cakeNavigation;
   cakeEntry.disabled = true;
-  const workshopModule=cake?null:import("./workshop.js?v=12");
+  const workshopModule=cake?null:import("./workshop.js?v=13");
   experience.hidden = true;
   document.querySelector(".page-header").hidden = true;
   controls.hidden = true;
@@ -426,7 +426,7 @@ document.getElementById('identity-form').addEventListener('submit',async event=>
   const button=document.getElementById('identity-submit'),nameInput=document.getElementById('birthday-name'),dateInput=document.getElementById('birthday-password'),error=document.getElementById('identity-error');
   if(button.disabled)return;button.disabled=true;error.textContent='';nameInput.removeAttribute('aria-invalid');dateInput.removeAttribute('aria-invalid');
   try{
-    const [profile,interaction]=await Promise.all([import('./birthday-profile.js?v=2'),import('./heart-cards.js?v=1')]);
+    const [profile,interaction]=await Promise.all([import('./birthday-profile.js?v=3'),import('./heart-cards.js?v=1')]);
     const next=profile.createBirthdayProfile(nameInput.value,dateInput.value);profile.setRecipient(next);recipient=next;
     cardInteraction??=interaction.createCardInteraction({cards,stage,getNodes:()=>nodes,getPositions:()=>positions,getCardSize:()=>({width:cardWidth,height:cardHeight}),position:positionCard,onStatus:text=>status.textContent=text});
     document.getElementById('recipient-greeting').textContent=`只送给 ${next.name}`;

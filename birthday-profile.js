@@ -18,7 +18,7 @@ export function createBirthdayProfile(nameValue, birthdayValue, today = shanghai
   const before=today.month<month||today.month===month&&today.day<day;
   const passed=today.month>month||today.month===month&&today.day>day;
   const celebrationYear=today.year+(passed?1:0);
-  const birthdayAge=celebrationYear-year,currentAge=today.year-year-(before?1:0);
+  const currentAge=today.year-year-(before?1:0),birthdayAge=currentAge;
   return Object.freeze({name,birthdayAge,currentAge,celebrationYear,birthdayLabel:`${match[2]}.${match[3]}`});
 }
 export function setRecipient(profile){recipient=profile;}
