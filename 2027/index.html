@@ -657,6 +657,7 @@
     const audioBtn = document.getElementById('audio-btn');
     audioBtn.title = '背景音乐：把回忆拼好给你';
     let musicDesired = true;
+    let autoplayBlocked = false;
 
     function setMusicButtonState(active) {
       audioBtn.classList.toggle('active', active);
@@ -666,7 +667,11 @@
     function tryPlayBackgroundMusic() {
       if (!musicDesired) return Promise.resolve(false);
       setMusicButtonState(true);
-      return backgroundMusic.play().then(() => true).catch(() => {
+      return backgroundMusic.play().then(() => {
+        autoplayBlocked = false;
+        return true;
+      }).catch(() => {
+        autoplayBlocked = true;
         setMusicButtonState(false);
         return false;
       });
@@ -678,6 +683,16 @@
         if (event.type !== 'keydown' && event.target?.closest?.('#audio-btn')) return;
         events.forEach((type) => window.removeEventListener(type, unlock, true));
         if (!musicDesired) return;
+        if (autoplayBlocked && event.target?.tagName === 'CANVAS') {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          const swallowClick = (clickEvent) => {
+            clickEvent.preventDefault();
+            clickEvent.stopImmediatePropagation();
+          };
+          window.addEventListener('click', swallowClick, true);
+          setTimeout(() => window.removeEventListener('click', swallowClick, true), 500);
+        }
         audioEngine.activate();
         tryPlayBackgroundMusic();
       };
